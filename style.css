@@ -1,0 +1,115 @@
+.hero{
+    background-image: url(./Assets/car\ 1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 10%;
+     padding-bottom: 10%;
+}
+.first-heading{
+    font-size: 50px;
+}
+.second-heading{
+    font-size: 60px;
+}
+
+
+body {
+  overflow-x: hidden;
+}
+.vehicles .card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.vehicles h1 {
+  font-size: 2rem;
+}
+@media (max-width: 425px){
+  .container{
+    width: 100% !important;
+    margin-top: 0px !important;
+  }
+  .container h1{
+    font-size: 25px !important;
+  }
+  .container p{
+    font-size: 15px !important;
+  }
+  .hero{
+    padding-top: 0% !important;
+    padding-bottom: 0% !important;
+  }
+  
+}
+@media (max-width: 576px) {
+  .vehicles h1 {
+    font-size: 1.6rem;
+  }
+}
+
+/* WHY CHOOSE US */
+.second-last {
+  background-color: #fff;
+}
+.dabba {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+.dabba:hover {
+  transform: translateY(-8px);
+}
+.dabba h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+.dabba p {
+  color: #555;
+  font-size: 0.95rem;
+}
+.icon i {
+  font-size: 2rem;
+}
+
+/* WHAT OUR CUSTOMERS SAY */
+.last {
+  background-color: #f8f9fa;
+}
+.l-heading {
+  font-size: 2rem;
+  font-weight: 700;
+}
+.l-para {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #555;
+}
+.l-card {
+  background: #fff;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+.l-card:hover {
+  transform: translateY(-8px);
+}
+.customer-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 3px solid #1482d7;
+}
+.heading {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: -5px;
+  margin-bottom: 10px;
+}
+.long {
+  font-size: 0.95rem;
+  color: #555;
+}
+.star {
+  color: #ffb400;
+  font-size: 1.2rem;
+}
